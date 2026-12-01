@@ -1,6 +1,6 @@
-# Juniper Table: demo restaurant website
+# Hot Honey: demo restaurant website
 
-A multi-page website for **Juniper Table**, a fictional neighbourhood bistro in Shoreditch, London. I made it as a demo to show restaurant owners what a modern site for them can look like. The restaurant, address, opening hours, events and menu are not real.
+A multi-page website for **Hot Honey**, a fictional neighbourhood bistro in Shoreditch, London. I made it as a demo to show restaurant owners what a modern site for them can look like. The restaurant, address, opening hours, events and menu are not real.
 
 ## Pages
 
