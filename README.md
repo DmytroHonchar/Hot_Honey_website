@@ -32,7 +32,7 @@ HTML, CSS and vanilla JavaScript. No frameworks, no build step. Fonts: Inter and
 ## Project structure
 
 ```
-Picante_website/
+Hot_Honey_website/
 ├── index.html, menu.html, events.html, gallery.html, private-hire.html, contact.html
 ├── css/        # variables.css, base.css, components.css, one file per page
 ├── js/         # main.js, animations.js, menu.js, gallery.js, forms.js
